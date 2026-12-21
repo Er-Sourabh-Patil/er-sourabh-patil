@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 300" role="img" aria-labelledby="title desc">
+<title id="title">Streaming telemetry animation</title><desc id="desc">Animated event packets flow through a streaming system. Illustrative animation, not live metrics.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0B1016"/><stop offset="1" stop-color="#17232D"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<style>
+.packet{animation:travel 5s linear infinite}.packet.p2{animation-delay:-1.7s}.packet.p3{animation-delay:-3.4s}
+.wave{stroke-dasharray:9 12;animation:dash 2s linear infinite}.pulse{animation:pulse 1.8s ease-in-out infinite alternate}
+@keyframes travel{0%{transform:translateX(0);opacity:0}8%{opacity:1}92%{opacity:1}100%{transform:translateX(840px);opacity:0}}
+@keyframes dash{to{stroke-dashoffset:-42}}@keyframes pulse{to{opacity:.35;filter:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="1160" height="300" rx="18" fill="url(#bg)"/><text x="34" y="38" fill="#84CC16" font-family="monospace" font-size="13" letter-spacing="3">STREAMING LAB / EVENT FLOW</text>
+<g font-family="Arial" text-anchor="middle"><rect x="35" y="95" width="190" height="105" rx="12" fill="#1E293B" stroke="#64748B"/><text x="130" y="137" fill="#F8FAFC" font-size="20" font-weight="bold">PRODUCERS</text><text x="130" y="164" fill="#94A3B8" font-size="13">API / Event source</text><rect x="365" y="95" width="190" height="105" rx="12" fill="#1D3025" stroke="#84CC16"/><text x="460" y="137" fill="#F8FAFC" font-size="20" font-weight="bold">KAFKA</text><text x="460" y="164" fill="#A3E635" font-size="13">Topics / Partitions</text><rect x="695" y="95" width="190" height="105" rx="12" fill="#1E293B" stroke="#38BDF8"/><text x="790" y="137" fill="#F8FAFC" font-size="20" font-weight="bold">SPARK</text><text x="790" y="164" fill="#7DD3FC" font-size="13">Structured Streaming</text><rect x="970" y="95" width="155" height="105" rx="12" fill="#30251D" stroke="#F97316"/><text x="1047" y="137" fill="#F8FAFC" font-size="20" font-weight="bold">SINK</text><text x="1047" y="164" fill="#FDBA74" font-size="13">Lakehouse</text></g>
+<path class="wave" d="M225 148H365M555 148H695M885 148H970" stroke="#84CC16" stroke-width="2" fill="none"/>
+<g filter="url(#glow)"><circle class="packet" cx="225" cy="148" r="6" fill="#D9F99D"/><circle class="packet p2" cx="225" cy="148" r="5" fill="#38BDF8"/><circle class="packet p3" cx="225" cy="148" r="4" fill="#F97316"/></g>
+<g class="pulse" fill="#84CC16"><circle cx="460" cy="95" r="4"/><circle cx="790" cy="95" r="4"/></g><text x="580" y="255" fill="#64748B" font-family="monospace" font-size="12" text-anchor="middle">CONCEPTUAL EVENT FLOW • ANIMATION IS NOT LIVE INFRASTRUCTURE TELEMETRY</text></svg>

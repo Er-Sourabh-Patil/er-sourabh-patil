@@ -1,111 +1,195 @@
 <div align="center">
-  <img src="./assets/hero-observatory.svg" width="100%" alt="Sourabh Patil — Data Engineering and Analytics"/>
-</div>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=900&color=7C3AED&center=true&vCenter=true&width=850&lines=Building+Data+Pipelines;Python+%7C+SQL+%7C+PySpark;Kafka+%7C+Databricks+%7C+AWS;Turning+Raw+Data+into+Insights"/>
-</p>
+<img src="./assets/command-center.svg" width="100%" alt="Sourabh Patil | Data Engineering and AI"/>
 
-<p align="center">
-  <a href="https://github.com/Er-Sourabh-Patil"><img src="https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=white"/></a>
-  <a href="https://er-sourabh-patil.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=firefox&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-</p>
-
-<img src="./assets/section-divider.svg" width="100%" alt=""/>
-
-## `01` — The person behind the pipelines
-
-Hey! I'm **Sourabh Suresh Patil**, an AI & Data Science graduate (B.Tech, 2022–2026) and a **PGCP learner at C-DAC**, focused on Big Data Analytics and Data Engineering.
-
-I like working where software engineering meets data: building ingestion workflows, processing large datasets, exploring distributed systems, and turning messy records into useful insights.
-
-- Currently deepening my skills in **PySpark, Kafka, Databricks, SQL and AWS**.
-- Interested in **batch + streaming data engineering**, lakehouse design and analytics.
-- Building practical projects that connect ingestion, transformation, storage and visualization.
-- Portfolio: [er-sourabh-patil.github.io/portfolio](https://er-sourabh-patil.github.io/portfolio/)
-
-<img src="./assets/section-divider.svg" width="100%" alt=""/>
-
-## `02` — Selected builds
-
-| Project | What it explores | Stack |
-|---|---|---|
-| [FraudShield](https://github.com/tn-cera/FraudSheild) | Real-time UPI fraud detection and streaming pipeline | Python, Kafka, Databricks |
-| [DataPilot AI](https://github.com/Er-Sourabh-Patil) | Agentic data preparation and analytics platform concept | Streamlit, Python, Databricks |
-| [StockPulse](https://github.com/Er-Sourabh-Patil) | Real-time market data engineering and analytics concept | Kafka, PySpark, AWS |
-| [WorkHub AI](https://github.com/Er-Sourabh-Patil/WorkHub-AI) | Employee management with AI assistant and face-recognition attendance | Flask, SQLite, Gemini API |
-| [EDA Capstone](https://github.com/Er-Sourabh-Patil/EDA-CAPSTONE-PROJECT) | Indian e-commerce transaction analysis | Databricks, Python, SQL |
-| [ClassPulse](https://github.com/Er-Sourabh-Patil) | Computer-vision based people counting and attendance workflow | Python, YOLO, Flask |
-
-<img src="./assets/section-divider.svg" width="100%" alt=""/>
-
-## `03` — A data system, in motion
-
-<div align="center">
-  <img src="./assets/pipeline-orbit.svg" width="100%" alt="Animated data pipeline from ingestion through Kafka and Spark to lakehouse analytics"/>
-</div>
-
-## `04` — Lakehouse thinking
-
-<div align="center">
-  <img src="./assets/medallion-flow.svg" width="100%" alt="Animated bronze silver gold data architecture"/>
-</div>
-
-<img src="./assets/section-divider.svg" width="100%" alt=""/>
-
-## `05` — My toolkit
-
-<div align="center">
-
-**Languages & development**
-
-<img src="https://skillicons.dev/icons?i=python,java,c,html,css,js,git,github,linux,vscode"/>
-
-**Data engineering & cloud**
-
-<img src="https://skillicons.dev/icons?i=aws,docker,mysql,postgres,sqlite"/>
-
-<img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white"/>
-<img src="https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white"/>
-<img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white"/>
-<img src="https://img.shields.io/badge/Delta%20Lake-6B4FBB?style=for-the-badge&logo=delta&logoColor=white"/>
-<img src="https://img.shields.io/badge/PySpark-EE8A20?style=for-the-badge&logo=apachespark&logoColor=white"/>
-
-**Analytics & application stack**
-
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Flask-222222?style=for-the-badge&logo=flask&logoColor=white"/>
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
+<a href="https://github.com/Er-Sourabh-Patil">
+  <img src="https://img.shields.io/badge/GitHub-Profile-111827?style=flat-square&logo=github&logoColor=white"/>
+</a>
+<a href="https://er-sourabh-patil.github.io/portfolio/">
+  <img src="https://img.shields.io/badge/Portfolio-Explore-84CC16?style=flat-square&logo=firefox&logoColor=111827"/>
+</a>
+<a href="https://www.linkedin.com/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/>
+</a>
+<img src="https://komarev.com/ghpvc/?username=Er-Sourabh-Patil&style=flat-square&color=84CC16&label=PROFILE+VIEWS"/>
 
 </div>
 
+---
+
+## Sourabh Suresh Patil
+**Data Engineering · Big Data Analytics · Applied AI**
+
+B.Tech in Artificial Intelligence & Data Science | C-DAC PGCP — Big Data Analytics
+
+I build data-intensive applications and engineering workflows — from ingestion and transformation to analytics, automation and user-facing products. My focus is on understanding how systems behave at scale and designing practical solutions with Python, SQL, Spark, Kafka and cloud technologies.
+
+[Portfolio](https://er-sourabh-patil.github.io/portfolio/) · [GitHub repositories](https://github.com/Er-Sourabh-Patil?tab=repositories)
+
+---
+
+## Engineering focus
+
 <div align="center">
-  <img src="./assets/skill-marquee.svg" width="100%" alt="Animated technology marquee"/>
+  <img src="./assets/data-platform.svg" width="100%" alt="Data engineering platform architecture"/>
 </div>
 
-<img src="./assets/section-divider.svg" width="100%" alt=""/>
+| Domain | What I work with |
+|---|---|
+| Data engineering | ETL/ELT, batch processing, streaming concepts, data quality, pipeline design |
+| Big data | Apache Spark, PySpark, Databricks, Delta Lake, medallion architecture |
+| Streaming & messaging | Apache Kafka, event generation, stream-processing workflows |
+| Programming & analytics | Python, SQL, Pandas, NumPy, statistics, exploratory data analysis |
+| Databases & storage | MySQL, PostgreSQL, SQLite, AWS S3 |
+| Application development | Flask, Streamlit, REST API integration, Java, HTML/CSS/JavaScript |
+| AI / computer vision | Scikit-learn, TensorFlow/Keras, PyTorch, OpenCV, YOLO, DeepFace |
+| Dev & deployment | Git, GitHub, Linux, Docker, AWS EC2 |
 
-## `06` — GitHub activity
+## Interactive engineering visuals
+
+These animated diagrams illustrate the kinds of systems and workflows I work with. They are visual explainers, not connected production telemetry.
 
 <div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Er-Sourabh-Patil&show_icons=true&hide_border=true&bg_color=FFF9F0&title_color=7C3AED&icon_color=EA580C&text_color=292524&rank_icon=github" alt="GitHub statistics"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Er-Sourabh-Patil&layout=compact&hide_border=true&bg_color=FFF9F0&title_color=7C3AED&text_color=292524" alt="Top languages"/>
+  <img src="./assets/streaming-telemetry.svg" width="100%" alt="Animated Kafka and Spark event streaming flow"/>
 </div>
 
 <div align="center">
-  <img width="75%" src="https://streak-stats.demolab.com?user=Er-Sourabh-Patil&hide_border=true&background=FFF9F0&ring=7C3AED&fire=EA580C&currStreakLabel=7C3AED&sideLabels=57534E&dates=78716C" alt="GitHub contribution streak"/>
-</div>
-
-## `07` — Contribution garden
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Er-Sourabh-Patil/Er-Sourabh-Patil/output/snake.svg" width="100%" alt="Contribution snake animation"/>
+  <img src="./assets/pipeline-health.svg" width="100%" alt="Animated mock pipeline observability dashboard"/>
 </div>
 
 <div align="center">
-  <sub>Curiosity in. Clean data out. Repeat.</sub>
-  <br/><br/>
-  <img src="./assets/footer-wave.svg" width="100%" alt="Animated violet and orange footer wave"/>
+  <img src="./assets/skill-radar.svg" width="100%" alt="Animated technology radar"/>
+</div>
+
+<div align="center">
+  <img src="./assets/agentic-workflow.svg" width="100%" alt="Animated agentic data workflow"/>
+</div>
+
+## Selected engineering work\n\n**Quick navigation:** [FraudShield](#01--fraudshield) · [DataPilot AI](#02--datapilot-ai) · [StockPulse](#03--stockpulse) · [WorkHub AI](#04--workhub-ai) · [E-Commerce Analytics](#05--e-commerce-transaction-analytics) · [ClassPulse](#06--classpulse)\n
+
+<div align="center">
+  <img src="./assets/project-constellation.svg" width="100%" alt="Project portfolio map"/>
+</div>
+
+### 01 — FraudShield
+**Real-time UPI fraud detection pipeline** · Team project
+
+A streaming-oriented fraud detection project focused on generating transaction events and building an ingestion-to-analysis workflow.
+
+`Python` `Kafka` `Databricks` `Streaming` `ETL`
+
+[Source repository](https://github.com/tn-cera/FraudSheild)
+
+### 02 — DataPilot AI
+**Agentic data preparation and analytics platform** · Project concept
+
+A data workflow concept for uploading files or connecting APIs, validating incoming data, organizing raw data in Bronze, and using AI-assisted transformation toward structured Silver datasets.
+
+`Python` `Streamlit` `Databricks` `Agentic AI` `Data Quality`
+
+### 03 — StockPulse
+**Real-time stock market data engineering platform** · Project blueprint
+
+A pipeline concept for market-data ingestion and analytics using event streaming and distributed processing, with an AWS + Databricks direction.
+
+`Python` `Kafka` `PySpark` `AWS` `Databricks`
+
+### 04 — WorkHub AI
+**AI-integrated employee management and payroll system**
+
+An employee-management application combining an AI assistant with face-recognition attendance workflows.
+
+`Python` `Flask` `SQLite` `Gemini API` `DeepFace` `RetinaFace`
+
+[Source repository](https://github.com/Er-Sourabh-Patil/WorkHub-AI)
+
+### 05 — E-Commerce Transaction Analytics
+**EDA capstone | Indian e-commerce transactions**
+
+Data exploration and analytics project built using Databricks, focused on understanding transaction patterns and extracting business insights.
+
+`Python` `Databricks` `Pandas` `EDA`
+
+[Source repository](https://github.com/Er-Sourabh-Patil/EDA-CAPSTONE-PROJECT)
+
+### 06 — ClassPulse
+**Computer-vision people counting application**
+
+A Flask-based computer-vision project using object detection and tracking for people-counting workflows, deployed on AWS EC2.
+
+`Python` `Flask` `YOLO` `DeepSORT` `AWS EC2`
+
+---
+
+## Technology matrix
+
+<div align="center">
+
+**Languages & application development**
+
+<img src="https://skillicons.dev/icons?i=python,java,c,html,css,js,flask,git,github,linux,vscode" alt="Languages and development tools"/>
+
+**Data platforms, databases & infrastructure**
+
+<img src="https://skillicons.dev/icons?i=aws,docker,mysql,postgres,sqlite" alt="Cloud, databases and infrastructure"/>
+
+</div>
+
+| Core competency | Technologies |
+|---|---|
+| Distributed processing | Apache Spark · PySpark |
+| Lakehouse & data platform | Databricks · Delta Lake · Bronze/Silver/Gold |
+| Event streaming | Apache Kafka |
+| Data analysis | Pandas · NumPy · Scikit-learn |
+| AI & computer vision | TensorFlow · PyTorch · OpenCV · YOLO · DeepFace |
+| Backend & interfaces | Flask · Streamlit · REST APIs |
+| Cloud & operations | AWS EC2 · S3 · Docker · Linux |
+
+---
+
+## Data platform patterns
+
+<div align="center">
+  <img src="./assets/medallion-engine.svg" width="100%" alt="Animated medallion architecture"/>
+</div>
+
+**How I approach a data workflow**
+
+1. **Ingest** — bring data in from files, APIs or event streams.
+2. **Validate** — inspect schema, types, missing values and quality rules.
+3. **Transform** — clean, standardize, enrich and model datasets.
+4. **Store** — organize data into fit-for-purpose layers.
+5. **Analyze** — build aggregations, metrics and dashboards.
+6. **Operate** — monitor failures, throughput and repeatability.
+
+---
+
+## GitHub activity
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Er-Sourabh-Patil&show_icons=true&hide_border=true&bg_color=0B0F14&title_color=84CC16&icon_color=84CC16&text_color=CBD5E1&rank_icon=github" alt="GitHub statistics"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Er-Sourabh-Patil&layout=compact&hide_border=true&bg_color=0B0F14&title_color=84CC16&text_color=CBD5E1" alt="Most used languages"/>
+</div>
+
+<div align="center">
+  <img width="80%" src="https://streak-stats.demolab.com?user=Er-Sourabh-Patil&hide_border=true&background=0B0F14&ring=84CC16&fire=F97316&currStreakLabel=84CC16&sideLabels=CBD5E1&dates=94A3B8" alt="Contribution streak"/>
+</div>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Er-Sourabh-Patil/Er-Sourabh-Patil/output/snake.svg" width="100%" alt="Contribution graph animation"/>
+</div>
+
+---
+
+## Currently growing
+
+- Advanced Spark concepts and distributed data processing
+- Kafka-based event streaming and real-time pipelines
+- Databricks lakehouse architecture and data engineering
+- Cloud deployment and production-minded pipeline design
+- Stronger SQL, analytics and data modeling practices
+
+<div align="center">
+  <img src="./assets/footer-terminal.svg" width="100%" alt="End of profile"/>
+  <sub>Designing pipelines. Learning continuously. Shipping useful systems.</sub>
 </div>

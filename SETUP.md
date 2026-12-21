@@ -1,15 +1,17 @@
-# Setup
+# Sourabh Patil — Professional GitHub Profile README
 
-1. Create a **public repository named `Er-Sourabh-Patil`** (exactly your GitHub username) if you do not already have your profile README repository.
-2. Upload every file and folder from this ZIP to the repository root. Keep the `assets/` and `.github/workflows/` folders.
-3. Open **Settings → Actions → General → Workflow permissions** and allow read and write permissions.
-4. Open the **Actions** tab and run **Generate contribution snake** once, or wait for its scheduled run.
-5. The workflow publishes `snake.svg` to the `output` branch. The README already references that generated SVG.
+## Install
+1. Create or open the public repository named exactly `Er-Sourabh-Patil`.
+2. Upload the contents of this folder to the repository root (not the ZIP file).
+3. Preserve the `.github/workflows/` folder and `assets/` folder.
+4. In Settings → Actions → General → Workflow permissions, allow read and write permissions.
+5. Run the `Generate contribution snake` workflow once from the Actions tab.
 
-## Customize
-- Replace the LinkedIn placeholder URL in `README.md` with your profile URL.
-- Project links currently use known project URLs where available. Replace the profile-root links for projects whose exact repository URLs are not yet specified.
-- GitHub stats, typing text, and skill icons are hosted image services; they need internet access to render.
-- The custom SVG files in `assets/` are self-contained and stored in this repository.
+## Personalize before publishing
+- Replace the LinkedIn placeholder in README.md with the correct LinkedIn profile URL.
+- Confirm all project repository URLs and project descriptions. Some project links are intentionally pointed to your profile because a definitive public repository URL was not available.
+- Update any technologies that do not reflect your current proficiency.
+- GitHub stats and skill icons use external image services.
 
-All SVG animations are illustrative visuals, not live infrastructure telemetry. GitHub sanitizes SVG; CSS and SVG SMIL animations are used here, but rendering behavior can vary by client.
+## New animated assets in V3\n- `streaming-telemetry.svg` — animated Kafka/Spark event path\n- `pipeline-health.svg` — animated mock observability panel\n- `skill-radar.svg` — rotating technology radar\n- `agentic-workflow.svg` — animated agentic data workflow\n\n## Important limitation
+GitHub profile READMEs support Markdown and embedded images, not arbitrary JavaScript or application-style interactions. This design uses animated SVG artwork, clickable links, expandable repository-native elements only if you add them, and live third-party stats widgets. SVG animation and third-party services may render differently across clients.
